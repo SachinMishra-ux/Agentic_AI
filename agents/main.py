@@ -6,7 +6,7 @@ from tools import get_github_repo_info, get_github_repo_prs, get_weather
 from rich.console import Console
 
 # Load environment variables
-load_dotenv()
+load_dotenv(override=True)
 
 def main():
     console = Console()

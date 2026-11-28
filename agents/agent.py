@@ -7,7 +7,7 @@ from rich.console import Console
 from rich.panel import Panel
 
 # Load environment variables
-load_dotenv()
+load_dotenv(override=True)
 
 # --- GENERIC REACT SYSTEM PROMPT ---
 
@@ -33,7 +33,7 @@ Thought:"""
 
 
 class ReActAgent:
-    def __init__(self, tools: list = None, model_name: str = "gemini-2.5-flash"):
+    def __init__(self, tools: list = None, model_name: str = "gemini-3.5-flash-lite"):
         """
         Initializes the generic ReAct agent.
         
