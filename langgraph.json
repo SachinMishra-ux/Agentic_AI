@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "linkedin_post": "./linkedin_graph.py:graph"
+  },
+  "env": ".env"
+}
