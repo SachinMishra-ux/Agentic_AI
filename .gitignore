@@ -9,3 +9,7 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+# OS & local database files
+.DS_Store
+whatsapp_bot_memory.sqlite
